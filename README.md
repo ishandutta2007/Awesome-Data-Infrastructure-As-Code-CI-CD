@@ -64,7 +64,7 @@ The global **DataOps, Infrastructure-as-Code (IaC), and CI/CD automation** marke
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub Stars (descending). Click any star badge to view the repository's stargazers.*
+*Sorted by GitHub_Stars (descending). Click any Stars_Badge to view the repository's stargazers.*
 
 - **[Act (`nektos/act`)](https://github.com/nektos/act)** [![GitHub Repo stars](https://img.shields.io/github/stars/nektos/act?style=social&color=white)](https://github.com/nektos/act/stargazers)  
   Run your GitHub Actions workflows locally using Docker, enabling data engineers to test dbt Slim CI, SQL linters, and Terraform plans before pushing commits.
@@ -183,4 +183,4 @@ Thank you for exploring **Awesome Data Infrastructure as Code (CI/CD)**! If you 
 
 ## ⚠️ Disclaimer
 
-Pricing, free tier limits, company valuations, and GitHub star counts are point-in-time snapshots (December 2026) and may change. Always verify current terms on each vendor's official pricing page.
+Pricing, free tier limits, company valuations, and GitHub Stars_Counts are point-in-time snapshots (December 2026) and may change. Always verify current terms on each vendor's official pricing page.
