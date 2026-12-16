@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Databricks Asset Bundles (DABs)](https://databricks.com)**  
-
-  Declarative YAML-based Infrastructure-as-Code framework natively integrated with Databricks CLI and Git providers to package, validate, and deploy notebooks, jobs, Delta Live Tables, and ML models across environments.
-
-
-
-- **[dbt Cloud (dbt Labs)](https://getdbt.com)**  
-
-  Managed cloud analytics engineering platform featuring Slim CI pull-request builds, automated staging schemas, Git synchronization, and scheduled production job runs.
-
-
-
-- **[HCP Terraform (Terraform Cloud)](https://hashicorp.com)**  
-
-  Managed Infrastructure-as-Code collaboration and state-management platform for provisioning Snowflake, Databricks, BigQuery, AWS, and Confluent resources via HCL.
-
-
-
-- **[Pulumi Cloud](https://pulumi.com)**  
-
-  Modern Infrastructure-as-Code platform allowing data engineers to define cloud warehouses, Kubernetes clusters, and data pipelines in Python, TypeScript, Go, or YAML.
-
-
-
-- **[GitHub Actions](https://github.com)**  
-
-  Event-driven CI/CD automation platform deeply integrated into GitHub repositories for running SQL linters, dbt Slim CI checks, Terraform plans, and data quality gates on pull requests.
-
-
-
-- **[GitLab CI/CD](https://gitlab.com)**  
-
-  All-in-one DevSecOps and CI/CD platform providing built-in container registries, Terraform state backends, and multi-stage data deployment pipelines.
-
-
-
-- **[Dagster+ (Dagster Cloud)](https://dagster.io)**  
-
-  Cloud orchestration platform featuring ephemeral Branch Deployments that automatically spin up isolated staging environments for every pull request.
-
-
-
-- **[Prefect Cloud](https://prefect.io)**  
-
-  Managed workflow orchestration control plane supporting Git-based deployments, event-driven triggers, CI/CD blocks, and hybrid work-pool execution.
-
-
-
-- **[Astronomer (Astro)](https://astronomer.io)**  
-
-  Enterprise managed Apache Airflow platform providing Astro CLI preview environments, GitHub/GitLab CI/CD templates, and automated DAG deployments.
-
-
-
-- **[Tobiko Cloud (Managed SQLMesh)](https://tobikodata.com)**  
-
-  Cloud transformation platform delivering Virtual Data Environments, zero-copy CI/CD plan previews, and automated column-level impact analysis.
+| Product | Description | Starting Paid Pricing | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Databricks Asset Bundles (DABs)](https://databricks.com)** | Declarative YAML-based Infrastructure-as-Code framework natively integrated with Databricks CLI and Git providers to package, validate, and deploy notebooks, jobs, Delta Live Tables, and ML models across environments. | Pay-as-you-go DBU consumption (e.g., Serverless SQL/Jobs starting around $0.07–$0.15/DBU+ depending on cloud & workload) | **Databricks Free Edition** (forever free, serverless only, 1 2X-Small SQL warehouse, max 5 concurrent job tasks, 3 apps) + **Free Trial** ($400 DBU credits over 14–30 days; cloud infra billed separately) | **$190B** valuation (Aug 2026); **>$7B** revenue run-rate |
+| **[GitHub Actions](https://github.com)** | Event-driven CI/CD automation platform deeply integrated into GitHub repositories for running SQL linters, dbt Slim CI checks, Terraform plans, and data quality gates on pull requests. | **$4/user/month** (Pro) or **$4/user/month** (Team); overages at $0.006/min (2-core Linux) | **Free forever**: Unlimited minutes on public repos; **$12/mo** compute allowance (~2,000 2-core Linux mins) on private repos, **500 MB** artifact storage, **10 GB** cache/repo | **$15B–$20B+** implicit valuation (acquired by Microsoft for $7.5B); **>$2B** ARR |
+| **[GitLab CI/CD](https://gitlab.com)** | All-in-one DevSecOps and CI/CD platform providing built-in container registries, Terraform state backends, and multi-stage data deployment pipelines. | **$29/user/month** (Premium, billed annually) | **Free forever**: **400 compute minutes/month** on shared runners (unlimited on self-hosted), **10 GiB** storage/project, up to **5 users** per private group | **~$7.7B–$8.1B** market cap; **>$1B** ARR ($955M FY26) |
+| **[HCP Terraform (Terraform Cloud)](https://hashicorp.com)** | Managed Infrastructure-as-Code collaboration and state-management platform for provisioning Snowflake, Databricks, BigQuery, AWS, and Confluent resources via HCL. | **Essentials** pay-as-you-go per resource-hour beyond 500 managed resources | **Free forever**: Up to **500 managed resources**, **unlimited users**, **1 concurrent run** | **$6.4B** acquisition by IBM (Feb 2025); **$583M–$646M** revenue |
+| **[dbt Cloud (dbt Labs)](https://getdbt.com)** | Managed cloud analytics engineering platform featuring Slim CI pull-request builds, automated staging schemas, Git synchronization, and scheduled production job runs. | **$100/developer seat/month** (Starter, up to 5 seats, 15,000 models/mo) | **Developer tier (Free forever)**: **1 developer seat**, **1 project**, up to **3,000 successful model builds/month** | **$4.2B** valuation (merged with Fivetran in 2026); **>$100M** ARR |
+| **[Astronomer (Astro)](https://astronomer.io)** | Enterprise managed Apache Airflow platform providing Astro CLI preview environments, GitHub/GitLab CI/CD templates, and automated DAG deployments. | **$0.35/hour** per deployment (Developer Plan, pay-as-you-go) | **14-day free trial**: Sandbox limits of **1 workspace**, **1 deployment**, small worker sizing, and promotional trial credits (~$20–$300) | **~$775M–$778M** Series D valuation ($2.1B+ secondary); **~$39.5M** est. ARR |
+| **[Pulumi Cloud](https://pulumi.com)** | Modern Infrastructure-as-Code platform allowing data engineers to define cloud warehouses, Kubernetes clusters, and data pipelines in Python, TypeScript, Go, or YAML. | **Essentials** paid team tier (per-resource/credit pricing beyond free tier) | **Free forever**: **1 user**, unlimited projects/stacks/updates, **500 deployment workflow minutes/month** (concurrency 1) | **~$390M** est. valuation; **~$17M–$25M** est. ARR |
+| **[Dagster+ (Dagster Cloud)](https://dagster.io)** | Cloud orchestration platform featuring ephemeral Branch Deployments that automatically spin up isolated staging environments for every pull request. | **$10/month** base (Solo: 1 user, 1 code location) + $0.04/credit & $0.01/min serverless compute | **30-day free trial** on paid tiers (no permanent free cloud tier; Dagster OSS is Apache 2.0) | **~$100M–$135M** est. valuation (acquired by Prefect in 2026); **$7M–$14M** est. ARR |
+| **[Prefect Cloud](https://prefect.io)** | Managed workflow orchestration control plane supporting Git-based deployments, event-driven triggers, CI/CD blocks, and hybrid work-pool execution. | **$100/month** (Starter: 3 users, 20 deployments, 75 hrs serverless compute) | **Hobby tier (Free forever)**: Up to **2 users**, **5 active deployments**, **500 serverless compute minutes/month**, **7-day** log retention | **~$44M–$47M** total funding; **~$13M–$15M** est. ARR |
+| **[Tobiko Cloud (Managed SQLMesh)](https://tobikodata.com)** | Cloud transformation platform delivering Virtual Data Environments, zero-copy CI/CD plan previews, and automated column-level impact analysis. | **Custom platform fee + usage** (no seat/project limits; quote-only) | **Custom sales-led PoC/trial only** (no self-serve free cloud tier; SQLMesh OSS is Apache 2.0) | **$21.8M** total funding (acquired by Fivetran in 2025) |
 
 
 
